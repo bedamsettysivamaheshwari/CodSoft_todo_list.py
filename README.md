@@ -1,6 +1,6 @@
 # To-Do List Application
 
-TTo-Do List Application
+To-Do List Application
 
 This is a simple command-line To-Do List application developed using Python. It helps users organize and manage their daily tasks efficiently.
 
